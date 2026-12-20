@@ -1,0 +1,6 @@
+
+argon2-cffi
+SQLAlchemy
+tensorflow==2.21.0
+nicegui
+pillow
